@@ -146,7 +146,7 @@ struct gbcap_rec {
 
 #define GBCAP_MAX_BPS    10u   /* arm64: 6 instruction + 4 data debug registers, armed together */
 #define GBCAP_MAX_LEN    (64u * 1024u)
-#define GBCAP_RING_BYTES (2u * 1024u * 1024u)
+#define GBCAP_RING_BYTES (256u * 1024u * 1024u)
 #define GBCAP_STACK_MAX  2048u /* max stack-window bytes per hit */
 #define GBCAP_FP_MAX     32u   /* max frame-pointer levels walked per hit */
 
